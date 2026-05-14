@@ -1,0 +1,137 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+header {
+   background-color: rgba(8, 46, 129, 0.845);
+   color: wheat;
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.hero{
+    background-color:rgba(8, 46, 129, 0.845);
+    padding: 40px 80px;
+    
+}
+h2{
+    color: white;
+    margin-bottom: 30px;
+    font-size: 2,5rem;
+}
+p{
+     margin-bottom: 30px;
+     font-size: 1.5rem;
+     color: white;
+}
+
+.boton {
+    width: 300px;
+    font-size: 24px;
+font-weight: bold;
+         background-color: blue;
+         color: white;
+         border: 2px solid blu;
+         border-radius: 3px;
+         padding: 12px 24px;
+         cursor: pointer;
+         transition:background-color  .35s ease ;
+         margin-left: 20px;
+         margin-top: 2px;
+
+ }
+.boton:hover {
+    background-color: blueviolet;
+    border: 2px solid black;
+}
+.grande {
+     width: 250px;
+    font-size: 24px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background-color .35s ease;
+    margin: 20px;
+}
+.grande:hover {
+    background-color: orange;
+    border: 2px solid black;
+}
+.boton2 {
+    width: 300px;
+    font-size: 24px;
+font-weight: bold;
+         background-color: rgb(255, 255, 0);
+         color: black;
+         border: 2px solid  rgb(255, 255, 0);
+         border-radius: 3px;
+         padding: 12px 24px;
+         cursor: pointer;
+         transition:background-color  .35s ease ;
+         margin-left: 20px;
+         margin-top: 2px;
+
+ }
+.boton2:hover {
+    background-color: rgb(226, 43, 43);
+    border: 2px solid black;}
+    .contenedor{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: rgba(31, 67, 147, 0.845);
+    }
+    .foto {
+       transition: transform .45s ease;
+    }
+    .foto:hover {
+        transform:scale(1.08);
+    }
+    .contenedor-tarjetas {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        background-color: royalblue;
+    }
+    .tarjeta{
+        width: 250px;
+        padding: 20px;
+        border-radius: 16px;
+        background-color: rgb(31, 26, 134);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        transition: transform .35s ease,box-shadow .35s ease;
+        flex: 1;
+    }
+    .tarjeta:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 22px rgb(0, 0, 0);
+    }
+    .tarjeta h3 {
+     margin-top: 10px;
+     margin-bottom: 12px;
+        color: white;
+    }
+    .tarjeta a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        transition: color 3s ease;
+    }
+    .tarjeta a:hover {
+        color: rgb(255, 221, 0);
+    }
+    .ultima{
+        background-color: rgba(1, 1, 1, 0.845);
+        color: rgba(31, 67, 147, 0.845);
+        padding: 40px 60px;
+        text-align: center;
+        font-weight: bold;
+    }
